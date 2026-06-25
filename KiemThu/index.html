@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyShoes - Giày Nike Chính Hãng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="header-top-inner"> <div class="logo">
+                    <h1>MYSHOES<span>.vn</span></h1>
+                </div>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Bạn muốn tìm đôi giày nào?">
+                    <button onclick="searchProduct()">🔍</button>
+                </div>
+                <div class="header-actions">
+                    <div id="account-box"></div>
+                    <a href="thanhtoan.html" class="header-link">🛒 Giỏ hàng</a>
+                </div>
+            </div> </div>
+        <nav class="nav-menu">
+            <div class="nav-menu-inner">
+                <div class="nav-menu-inner">
+                    <div class="nav-menu-inner">
+                        <a href="adidas.html">Giày Adidas</a>
+                        <a href="asics.html">Giày Asics</a>
+                        <a href="lacoste.html">Giày Lacoste</a>
+                        <a href="puma.html">Giày Puma</a>
+                        <a href="index.html">Giày Nike</a>
+                        <a href="phukien.html">Phụ kiện</a>
+                        <a href="tintuc.html">Tin tức</a> <a href="lienhe.html">Liên hệ</a>
+                        <a href="#" class="sale-text">⚡ Sale</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="breadcrumb">
+        <span>Trang chủ</span> > <span>Giày Nike</span>
+    </div>
+
+    <main class="container">
+        
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>BỘ LỌC</h3>
+                <span class="clear-filter" onclick="clearFilters()">Xóa lọc</span>
+            </div>
+            
+            <div class="filter-group">
+                <h4>Khoảng giá (VNĐ)</h4>
+                <div class="price-input">
+                    <input type="number" placeholder="Từ">
+                    <span>-</span>
+                    <input type="number" placeholder="Đến">
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Kích cỡ (Size)</h4>
+                <div class="size-grid">
+                    <button class="size-btn">37.5</button>
+                    <button class="size-btn">38</button>
+                    <button class="size-btn">38.5</button>
+                    <button class="size-btn">39</button>
+                    <button class="size-btn">40</button>
+                    <button class="size-btn">40.5</button>
+                    <button class="size-btn">41</button>
+                    <button class="size-btn">42</button>
+                    <button class="size-btn">42.5</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Trạng thái</h4>
+                <label><input type="checkbox"> Hàng mới về</label>
+                <label><input type="checkbox"> Đang giảm giá</label>
+            </div>
+
+            <button class="btn-apply" onclick="applyFilter()">ÁP DỤNG BỘ LỌC</button>
+        </aside>
+
+        <section class="main-content">
+            <div class="banner">
+                <img src="https://intphcm.com/data/upload/poster-giay-just-do-it.jpg" alt="Nike Banner">
+            </div>
+
+            <div class="product-header">
+                <h2>GIÀY NIKE CHÍNH HÃNG</h2>
+                <div class="sort-by">
+                    Sắp xếp: 
+                    <select>
+                        <option>Mới nhất</option>
+                        <option>Giá tăng dần</option>
+                        <option>Giá giảm dần</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productList">
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-sale">SIÊU SALE 12</span>
+                        <span class="badge-new">HÀNG MỚI VỀ</span>
+                    </div>
+                    <img src="data:image/jpeg;base64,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" alt="Giày" class="product-img">
+                    <h3 class="product-title">Giày Nike Journey Run SE Nữ - Hồng</h3>
+                    <div class="product-price">2.890.000₫ <del>3.100.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 24</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-discount">-7%</span>
+                    </div>
+                    <img src="data:image/jpeg;base64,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" alt="Giày" class="product-img">
+                    <h3 class="product-title">Giày Nike Air Max Alpha Trainer 6 Nam - Xanh</h3>
+                    <div class="product-price">2.690.000₫ <del>2.919.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 23</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-sale">SIÊU SALE 12</span>
+                    </div>
+                    <img src="https://giaynam.com/images/upload/giay-buoc-day-the-thao-nam-bd22025d%20(2).jpg" alt="Giày" class="product-img">
+                    <h3 class="product-title">Giày Nike Flex Train Nam - Đen</h3>
+                    <div class="product-price">2.390.000₫ <del>2.600.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 22</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-discount">-11%</span>
+                    </div>
+                    <img src="https://agiay.vn/wp-content/uploads/2021/09/TEST61-3.jpg" alt="Giày" class="product-img">
+                    <h3 class="product-title">Giày Nike Vomero 18 Nam - Navy</h3>
+                    <div class="product-price">4.190.000₫ <del>4.700.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 21</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-discount">-5%</span>
+                    </div>
+                    <img src="https://cdn.sachhayonline.com/wp-content/uploads/2026/03/giay-di-choi-tet.jpg" alt="Giày" class="product-img">
+                    <h3 class="product-title">Giày Nike Downshifter 14 Nữ - Trắng Xám</h3>
+                    <div class="product-price">2.190.000₫ <del>2.400.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 18</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-sale">SIÊU SALE 12</span>
+                    </div>
+                    <img src="https://giaycaosmartmen.com/wp-content/uploads/2020/09/mau-giay-hot-nhat-hien-nay-min.png" alt="Giày" class="product-img">
+                    <h3 class="product-title">Giày Nike Court Vision Low Nam - Xám Trắng</h3>
+                    <div class="product-price">2.390.000₫ <del>2.579.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 35</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-discount">-8%</span>
+                    </div>
+                    <img src="https://img.vuahanghieu.com/unsafe/0x0/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/news/content/2022/07/giay-dep-di-du-lich-1-jpg-1657871925-15072022145845.jpg" alt="Giày" class="product-img">
+                    <h3 class="product-title">Giày Nike Pegasus 42 Nam - Đen Trắng</h3>
+                    <div class="product-price">3.890.000₫ <del>4.100.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 50</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-new">TẶNG TẤT</span>
+                    </div>
+                    <img src="https://down-vn.img.susercontent.com/file/98af1398c5cebf4c845fdc6d35fec4b4" alt="Giày" class="product-img">
+                    <h3 class="product-title">Giày Nike Revolution 6 Nam - Xanh Trắng</h3>
+                    <div class="product-price">1.990.000₫ <del>2.100.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 4.9 | Đã bán 112</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Bản quyền thuộc về MyShoes Clone. Code by Bạn.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

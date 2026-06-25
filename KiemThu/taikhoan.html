@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài khoản - MyShoes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="header-top-inner">
+                <div class="logo">
+                    <h1>MYSHOES<span>.vn</span></h1>
+                </div>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm...">
+                    <button onclick="searchProduct()">🔍</button>
+                </div>
+                <div class="header-actions">
+                    <div id="account-box"></div>
+                    <a href="thanhtoan.html" class="header-link">🛒 Giỏ hàng</a>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-menu">
+            <div class="nav-menu-inner">
+                <a href="adidas.html">Giày Adidas</a>
+                <a href="asics.html">Giày Asics</a>
+                <a href="lacoste.html">Giày Lacoste</a>
+                <a href="puma.html">Giày Puma</a>
+                <a href="index.html">Giày Nike</a>
+                <a href="phukien.html">Phụ kiện</a>
+                <a href="tintuc.html">Tin tức</a>
+                <a href="lienhe.html">Liên hệ</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="breadcrumb">
+        <span>Trang chủ</span> > <span>Tài khoản</span>
+    </div>
+
+    <main class="account-container">
+        <section class="account-panel">
+            <h2 class="checkout-title">THÔNG TIN TÀI KHOẢN</h2>
+            <div id="profileBox"></div>
+        </section>
+
+        <section class="account-panel account-orders">
+            <h2 class="checkout-title">LỊCH SỬ ĐƠN HÀNG</h2>
+            <div id="orderHistory"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Bản quyền thuộc về MyShoes Clone. Code by Bạn.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

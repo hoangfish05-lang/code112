@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Ký - MyShoes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Khung Auth -->
+    <div class="auth-container">
+        <h2>TẠO TÀI KHOẢN MỚI</h2>
+        <form class="auth-form" onsubmit="registerUser(event)">
+            <input type="text" id="regName" placeholder="Họ và tên của bạn" required>
+            <input type="email" id="regEmail" placeholder="Nhập Email" required>
+            <input type="password" id="regPass" placeholder="Tạo mật khẩu" required minlength="6">
+            <button type="submit">ĐĂNG KÝ</button>
+        </form>
+        <div class="auth-links">
+            Đã có tài khoản? <a href="login.html">Đăng nhập</a><br><br>
+            <a href="index.html" style="color: #666;">← Quay lại Trang chủ</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

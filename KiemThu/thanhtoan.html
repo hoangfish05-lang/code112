@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh Toán - MyShoes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="header-top-inner">
+                <div class="logo">
+                    <h1>MYSHOES<span>.vn</span></h1>
+                </div>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm...">
+                    <button onclick="searchProduct()">🔍</button>
+                </div>
+                <div class="header-actions">
+                    <div id="account-box"></div>
+                    <a href="thanhtoan.html" class="header-link">🛒 Giỏ hàng</a>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-menu">
+            <div class="nav-menu-inner">
+                <a href="adidas.html">Giày Adidas</a>
+                <a href="asics.html">Giày Asics</a>
+                <a href="lacoste.html">Giày Lacoste</a>
+                <a href="puma.html">Giày Puma</a>
+                <a href="index.html">Giày Nike</a>
+                <a href="phukien.html">Phụ kiện</a>
+                <a href="tintuc.html">Tin tức</a>
+                <a href="lienhe.html">Liên hệ</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="breadcrumb">
+        <span>Trang chủ</span> > <span>Thanh toán</span>
+    </div>
+
+    <main class="container checkout-container">
+        
+        <div class="billing-details">
+            <h2 class="checkout-title">THÔNG TIN GIAO HÀNG</h2>
+            <form id="checkoutForm" onsubmit="completeOrder(event)">
+                <div class="form-group">
+                    <label>Họ và Tên người nhận *</label>
+                    <input type="text" placeholder="Nhập họ tên đầy đủ" required>
+                </div>
+                <div style="display: flex; gap: 20px;">
+                    <div class="form-group" style="flex: 1;">
+                        <label>Số điện thoại *</label>
+                        <input type="tel" placeholder="Nhập SĐT liên hệ" required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label>Email liên hệ</label>
+                        <input type="email" placeholder="Nhập Email (tùy chọn)">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Địa chỉ nhận hàng cụ thể *</label>
+                    <input type="text" placeholder="Số nhà, Tên đường, Phường/Xã, Quận/Huyện, Tỉnh/TP" required>
+                </div>
+                <div class="form-group">
+                    <label>Phương thức thanh toán *</label>
+                    <select required>
+                        <option value="cod">Thanh toán khi nhận hàng (COD)</option>
+                        <option value="bank">Chuyển khoản ngân hàng</option>
+                        <option value="momo">Thanh toán qua Ví MoMo</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn-checkout">XÁC NHẬN ĐẶT HÀNG</button>
+            </form>
+        </div>
+
+        <div class="order-summary">
+            <h2 class="checkout-title">ĐƠN HÀNG CỦA BẠN</h2>
+            
+            <div id="cartItemsList">
+                </div>
+
+            <div style="margin-top: 20px;">
+                <div class="order-total-row">
+                    <span>Tạm tính:</span>
+                    <span id="subTotal">0₫</span>
+                </div>
+                <div class="order-total-row">
+                    <span>Phí vận chuyển:</span>
+                    <span>30.000₫</span>
+                </div>
+                <div class="order-total-row final">
+                    <span>TỔNG TIỀN:</span>
+                    <span id="finalTotal">0₫</span>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Bản quyền thuộc về MyShoes Clone. Code by Bạn.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

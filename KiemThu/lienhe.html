@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - MyShoes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="header-top-inner">
+                <div class="logo">
+                    <h1>MYSHOES<span>.vn</span></h1>
+                </div>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Bạn muốn tìm gì?">
+                    <button onclick="searchProduct()">🔍</button>
+                </div>
+                <div class="header-actions">
+                    <div id="account-box"></div>
+                    <a href="thanhtoan.html" class="header-link">🛒 Giỏ hàng</a>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-menu">
+            <div class="nav-menu-inner">
+               <div class="nav-menu-inner">
+                    <a href="adidas.html">Giày Adidas</a>
+                    <a href="asics.html">Giày Asics</a>
+                    <a href="lacoste.html">Giày Lacoste</a>
+                    <a href="puma.html">Giày Puma</a>
+                    <a href="index.html">Giày Nike</a>
+                    <a href="phukien.html">Phụ kiện</a>
+                    <a href="tintuc.html">Tin tức</a> <a href="lienhe.html">Liên hệ</a>
+                    <a href="#" class="sale-text">⚡ Sale</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="breadcrumb">
+        <span>Trang chủ</span> > <span>Liên hệ</span>
+    </div>
+
+    <main class="container" style="display: block;"> <div class="contact-container">
+            <div class="contact-info">
+                <h3>THÔNG TIN LIÊN HỆ</h3>
+                <p>📍 <strong>Địa chỉ:</strong> Số 123 Đường Cầu Giấy, Phường Quan Hoa, Quận Cầu Giấy, Hà Nội.</p>
+                <p>📞 <strong>Hotline:</strong> 0987.654.321 (Phục vụ từ 8h - 22h hàng ngày)</p>
+                <p>✉️ <strong>Email:</strong> cskh@myshoes.vn</p>
+                
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3723.924045598168!2d105.79555631540243!3d21.035724892917757!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab47a9641773%3A0xea8326e5fc50ebdf!2zQ-G6p3UgR2nhuqV5LCBIw6AgTuG7mWk!5e0!3m2!1svi!2s!4v1680000000000!5m2!1svi!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+            <div class="contact-form-box">
+                <h3>GỬI TIN NHẮN CHO CHÚNG TÔI</h3>
+                <form id="contactForm" onsubmit="submitContact(event)">
+                    <input type="text" id="contactName" placeholder="Họ và tên của bạn *" required>
+                    <input type="email" id="contactEmail" placeholder="Địa chỉ Email *" required>
+                    <input type="tel" id="contactPhone" placeholder="Số điện thoại *" required>
+                    <textarea id="contactMessage" placeholder="Bạn cần hỗ trợ vấn đề gì? *" required></textarea>
+                    <button type="submit">GỬI TIN NHẮN</button>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Bản quyền thuộc về MyShoes Clone. Code by Bạn.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

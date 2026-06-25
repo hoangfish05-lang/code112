@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyShoes - Giày Puma Chính Hãng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="header-top-inner">
+                <div class="logo">
+                    <h1>MYSHOES<span>.vn</span></h1>
+                </div>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Bạn muốn tìm đôi giày nào?">
+                    <button onclick="searchProduct()">🔍</button>
+                </div>
+                <div class="header-actions">
+                    <div id="account-box"></div>
+                    <a href="thanhtoan.html" class="header-link">🛒 Giỏ hàng</a>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-menu">
+            <div class="nav-menu-inner">
+                <div class="nav-menu-inner">
+                                    <div class="nav-menu-inner">
+                    <a href="adidas.html">Giày Adidas</a>
+                    <a href="asics.html">Giày Asics</a>
+                    <a href="lacoste.html">Giày Lacoste</a>
+                    <a href="puma.html">Giày Puma</a>
+                    <a href="index.html">Giày Nike</a>
+                    <a href="phukien.html">Phụ kiện</a>
+                    <a href="tintuc.html">Tin tức</a> <a href="lienhe.html">Liên hệ</a>
+                    <a href="#" class="sale-text">⚡ Sale</a>
+                </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="breadcrumb">
+        <span>Trang chủ</span> > <span>Giày Puma</span>
+    </div>
+
+    <main class="container">
+        
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>BỘ LỌC</h3>
+                <span class="clear-filter" onclick="clearFilters()">Xóa lọc</span>
+            </div>
+            
+            <div class="filter-group">
+                <h4>Khoảng giá (VNĐ)</h4>
+                <div class="price-input">
+                    <input type="number" placeholder="Từ">
+                    <span>-</span>
+                    <input type="number" placeholder="Đến">
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Kích cỡ (Size)</h4>
+                <div class="size-grid">
+                    <button class="size-btn">37</button>
+                    <button class="size-btn">38</button>
+                    <button class="size-btn">39</button>
+                    <button class="size-btn">40</button>
+                    <button class="size-btn">40.5</button>
+                    <button class="size-btn">41</button>
+                    <button class="size-btn">42</button>
+                    <button class="size-btn">42.5</button>
+                    <button class="size-btn">43</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Trạng thái</h4>
+                <label><input type="checkbox"> Hàng mới về</label>
+                <label><input type="checkbox"> Đang giảm giá</label>
+            </div>
+
+            <button class="btn-apply" onclick="applyFilter()">ÁP DỤNG BỘ LỌC</button>
+        </aside>
+
+        <section class="main-content">
+            <div class="banner" style="background: linear-gradient(135deg, #111111, #8b0000);">
+                MYSHOES x PUMA - BƯỚC CHUYỂN ĐỘT PHÁ
+            </div>
+
+            <div class="product-header">
+                <h2>GIÀY PUMA CHÍNH HÃNG</h2>
+                <div class="sort-by">
+                    Sắp xếp: 
+                    <select>
+                        <option>Mới nhất</option>
+                        <option>Giá tăng dần</option>
+                        <option>Giá giảm dần</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productList">
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-new">HÀNG MỚI VỀ</span>
+                    </div>
+                    <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/392290/54/sv01/fnd/VNM/fmt/png/Gi%C3%A0y-th%E1%BB%83-thao-Caven-2.0" alt="Giày Puma" class="product-img">
+                    <h3 class="product-title">Giày Puma RS-X 3D Nam Nữ - Trắng Đen</h3>
+                    <div class="product-price">2.500.000₫ <del>2.800.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 95</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-sale">HOT HIT</span>
+                    </div>
+                    <img src="https://cdn.vuahanghieu.com/unsafe/0x900/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/product/2023/06/giay-the-thao-puma-carina-street-389390-01-mau-trang-size-37-6499492623aa0-26062023151534.jpg" alt="Giày Puma" class="product-img">
+                    <h3 class="product-title">Giày Puma Suede Classic XXI - Đen Trắng</h3>
+                    <div class="product-price">1.800.000₫ <del>2.100.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 4.9 | Đã bán 230</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-discount">-12%</span>
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfYlYaSP9jz0yX-hBaWMuA_hcBJ2jJSpY3pw&s" alt="Giày Puma" class="product-img">
+                    <h3 class="product-title">Giày Chạy Bộ Puma Deviate Nitro 2 Nam - Cam</h3>
+                    <div class="product-price">3.250.000₫ <del>3.700.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 62</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-sale">SIÊU SALE</span>
+                    </div>
+                    <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/394749/10/sv01/fnd/VNM/fmt/png/Gi%C3%A0y-th%E1%BB%83-thao-n%E1%BB%AF-CA-Pro" alt="Giày Puma" class="product-img">
+                    <h3 class="product-title">Giày Puma Smash V2 L Nam Nữ - Full Trắng</h3>
+                    <div class="product-price">1.190.000₫ <del>1.450.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★☆</span> 4.8 | Đã bán 450</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-discount">-5%</span>
+                    </div>
+                    <img src="https://voisport.vn/wp-content/uploads/2024/01/2052_result.jpg" alt="Giày Puma" class="product-img">
+                    <h3 class="product-title">Giày Thể Thao Puma Mayze Nữ (Đế Bánh Mỳ) - Trắng Sữa</h3>
+                    <div class="product-price">2.200.000₫ <del>2.350.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 110</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-new">TẶNG TẤT</span>
+                    </div>
+                    <img src="https://cdn.hstatic.net/files/200000078815/file/nhung-doi-giay-puma-dep-nhat_1__grande.jpg" alt="Giày Puma" class="product-img">
+                    <h3 class="product-title">Giày Puma Slipstream Heritage Nam - Trắng Đỏ</h3>
+                    <div class="product-price">2.450.000₫ <del>2.700.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 4.9 | Đã bán 88</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-discount">-15%</span>
+                    </div>
+                    <img src="https://heramo.com/blog/wp-content/uploads/2025/03/Tu-san-co-den-duong-pho-Puma-luon-dong-hanh-cung-ban.jpg" alt="Giày Puma" class="product-img">
+                    <h3 class="product-title">Giày Puma Electrify Nitro 3 Nam - Xanh Đen</h3>
+                    <div class="product-price">1.850.000₫ <del>2.190.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 4.7 | Đã bán 55</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="badges">
+                        <span class="badge-sale">SỐ LƯỢNG ÍT</span>
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwc15wwBl67NpjvUtYKpr05XMQ1Euei8MaFw&s" alt="Giày Puma Bóng Rổ" class="product-img">
+                    <h3 class="product-title">Giày Bóng Rổ Puma MB.02 Rick & Morty - Xanh Neon</h3>
+                    <div class="product-price">4.200.000₫ <del>4.500.000₫</del></div>
+                    <div class="product-rating"><span class="stars">★★★★★</span> 5.0 | Đã bán 34</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Bản quyền thuộc về MyShoes Clone. Code by Bạn.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
